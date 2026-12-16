@@ -1,0 +1,35 @@
+{
+  "de": {
+    "best_f": 0.0,
+    "worst_f": 0.0,
+    "mean_error": 0.0,
+    "median_error": 0.0,
+    "std_error": 0.0,
+    "iqr_error": 0.0,
+    "success_rate": 100.0,
+    "mean_nfe": 10000.0,
+    "mean_seconds": 0.17763570695727443
+  },
+  "hybrid": {
+    "best_f": 0.0,
+    "worst_f": 0.0,
+    "mean_error": 0.0,
+    "median_error": 0.0,
+    "std_error": 0.0,
+    "iqr_error": 0.0,
+    "success_rate": 100.0,
+    "mean_nfe": 10000.0,
+    "mean_seconds": 0.17082667779953528
+  },
+  "nm": {
+    "best_f": 0.9949590570932934,
+    "worst_f": 40.792966727003765,
+    "mean_error": 16.317230531948223,
+    "median_error": 12.934432432041103,
+    "std_error": 12.170463476202693,
+    "iqr_error": 16.91418265284037,
+    "success_rate": 0.0,
+    "mean_nfe": 120.33333333333333,
+    "mean_seconds": 0.0015382721864928802
+  }
+}
